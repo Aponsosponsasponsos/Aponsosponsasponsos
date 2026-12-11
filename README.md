@@ -1,5 +1,15 @@
-<div align="center">
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180§ion=head…
+👋 Hey, I'm Aponsosponsasponsos!
+💻 Aspiring Developer | Python | JavaScript | HTML | CSS
+
+Welcome to my GitHub profile! 🚀
+
+I'm passionate about technology, programming and creating projects. I'm constantly learning new skills, exploring different technologies and improving my coding abilities.
+
+🛠️ Languages & Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
 
 📊 GitHub Statistics
 
