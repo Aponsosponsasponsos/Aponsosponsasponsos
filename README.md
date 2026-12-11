@@ -1,4 +1,5 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180§ion=head…
+<div align="center">
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180§ion=head…
 
 📊 GitHub Statistics
 
