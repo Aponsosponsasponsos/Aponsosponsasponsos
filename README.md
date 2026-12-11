@@ -1,3 +1,9 @@
+<div align="center">
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180&section=header&text=Afonso&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35%22/%3E"/>
+ 
+</div>
+
 👋 Hey, I'm Aponsosponsasponsos!
 💻 Aspiring Developer | Python | JavaScript | HTML | CSS
 
